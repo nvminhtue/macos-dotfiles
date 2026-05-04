@@ -1,0 +1,157 @@
+# Brewfile.discovered — auto-generated 2026-05-01 16:24:25
+# Source machine: Tue’s MacBook Pro (arm64)
+# Review this file, comment out (#) anything you don't want migrated,
+# then move the kept entries into Brewfile.
+
+# ---------- Taps ----------
+tap "atlassian/acli"
+tap "github/gh"
+tap "hashicorp/tap"
+tap "heroku/brew"
+tap "homebrew/bundle"
+tap "homebrew/services"
+tap "ngrok/ngrok"
+tap "osx-cross/arm"
+tap "osx-cross/avr"
+tap "phrase/brewed"
+tap "qmk/qmk"
+tap "safedep/tap"
+tap "steipete/tap"
+tap "thoughtbot/formulae"
+tap "universal-ctags/universal-ctags"
+
+# ---------- CLI formulas ----------
+brew "act"
+brew "asdf"
+brew "atlassian/acli/acli"
+brew "awscli"
+brew "bore-cli"
+brew "checkov"
+brew "curl"
+brew "docutils"
+brew "erlang@24"
+brew "fish"
+brew "fop"
+brew "gh"
+brew "git"
+brew "git-lfs"
+brew "gnupg"
+brew "go"
+brew "groff"
+brew "gsl"
+brew "guile"
+brew "heroku/brew/heroku"
+brew "htop"
+brew "imagemagick"
+brew "jmeter"
+brew "k6"
+brew "libxslt"
+brew "mas"
+brew "mkcert"
+brew "openldap"
+brew "phrase-cli"
+brew "pnpm"
+brew "postgresql@14"
+brew "pre-commit"
+brew "pyenv"
+brew "python@3.10"
+brew "python@3.9"
+brew "qmk/qmk/qmk"
+brew "rtk"
+brew "safedep/tap/pmg"
+brew "spaceship"
+brew "telnet"
+brew "tfsec"
+brew "tree"
+brew "trivy"
+brew "universal-ctags"
+brew "unzip"
+brew "uv"
+brew "virtualenv"
+brew "yarn"
+brew "zlib"
+brew "zsh"
+
+# ---------- GUI apps (casks) ----------
+cask "1password"
+cask "1password-cli"
+cask "chromedriver"
+cask "codexbar"
+cask "docker"
+cask "docker-desktop"
+cask "github"
+cask "jetbrains-toolbox"
+cask "localxpose"
+cask "ngrok"
+cask "orbstack"
+cask "postman"
+cask "skitch"
+cask "stats"
+cask "stretchly"
+cask "visual-studio-code"
+
+# ---------- Mac App Store apps (mas) ----------
+mas "installed apps found", id: No
+
+# ---------- /Applications entries NOT installed via brew (manual installs) ----------
+# These are listed for your reference. Find the equivalent cask name at
+# https://formulae.brew.sh/cask/ and add it as: cask "name"
+# - 1Password for Safari
+# - Adobe Acrobat DC
+# - Adobe Creative Cloud
+# - Adobe Lightroom CC
+# - Adobe Lightroom Classic
+# - Android File Transfer
+# - Antigravity
+# - Arc
+# - Bitwarden
+# - Cap
+# - CCleaner
+# - Claude
+# - Cloudflare WARP
+# - Codex
+# - Cursor
+# - Darkroom
+# - DBeaver
+# - Dell
+# - Dia
+# - features.cfg
+# - Foxit PDF Reader
+# - Garmin Express
+# - GitHub Desktop
+# - Google Chrome
+# - GPG Keychain
+# - Grammarly Desktop
+# - Grammarly for Safari
+# - Hidden Bar
+# - Identity
+# - iTerm
+# - Karabiner-Elements
+# - Karabiner-EventViewer
+# - Keybase
+# - Kiro
+# - lghub
+# - logioptionsplus
+# - Mos
+# - Notion
+# - Obsidian
+# - Octotree
+# - Ollama
+# - OpenKey
+# - Proxyman
+# - Raycast
+# - Safari
+# - Shottr
+# - Slack
+# - Spark
+# - Sublime Text
+# - TablePlus
+# - Telegram
+# - TestFlight
+# - Utilities
+# - VIA 2
+# - VIA
+# - Warp
+# - wpsoffice
+# - Zalo
+# - ZAP

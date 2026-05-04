@@ -1,0 +1,39 @@
+[user]
+	name = Tyson
+	email = nvminhtue@gmail.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	editor = vim
+	autocrlf = input
+	excludesfile = ~/.gitignore_global
+
+[pull]
+	rebase = false
+
+[push]
+	default = current
+	autoSetupRemote = true
+
+[fetch]
+	prune = true
+
+[diff]
+	colorMoved = default
+
+[color]
+	ui = auto
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	cm = commit -m
+	last = log -1 HEAD
+	lg = log --oneline --graph --decorate -20
+	unstage = reset HEAD --
+
+[help]
+	autocorrect = prompt
