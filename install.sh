@@ -36,12 +36,12 @@ bash "${REPO_DIR}/scripts/link.sh"
 bash "${REPO_DIR}/scripts/dev-langs.sh"
 
 # ---- 6. macOS defaults ------------------------------------------------------
-if [[ -f "${REPO_DIR}/macos/defaults.sh" ]]; then
-  read -r -p "Apply macOS system defaults (Dock, Finder, keyboard)? [y/N] " yn
-  if [[ "${yn}" =~ ^[Yy]$ ]]; then
-    bash "${REPO_DIR}/macos/defaults.sh"
-  fi
-fi
+# if [[ -f "${REPO_DIR}/macos/defaults.sh" ]]; then
+#   read -r -p "Apply macOS system defaults (Dock, Finder, keyboard)? [y/N] " yn
+#   if [[ "${yn}" =~ ^[Yy]$ ]]; then
+#     bash "${REPO_DIR}/macos/defaults.sh"
+#   fi
+# fi
 
 echo
 echo "==> Done. Open a new terminal so the zsh config loads."

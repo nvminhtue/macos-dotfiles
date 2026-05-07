@@ -14,7 +14,7 @@ export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
 
 # Bigger Node heap by default
-export NODE_OPTIONS="--max-old-space-size=4096"
+# export NODE_OPTIONS="--max-old-space-size=4096"
 
 # Suppress macOS Catalina+ "default shell is zsh" notice
 export BASH_SILENCE_DEPRECATION_WARNING=1

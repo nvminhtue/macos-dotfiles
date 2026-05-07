@@ -49,7 +49,7 @@ brew "zlib"
 brew "zsh"
 
 # ---------- CLI: prompt + zsh plugins (sourced from zsh/zshrc) ----------
-brew "starship"
+# brew "starship"
 brew "zsh-autosuggestions"
 brew "zsh-syntax-highlighting"
 
@@ -83,7 +83,7 @@ brew "trivy"
 brew "safedep/tap/pmg"
 
 # ---------- CLI: load / perf testing (kept; remove if unused) ----------
-brew "jmeter"
+# brew "jmeter"
 brew "k6"
 
 # ---------- CLI: networking / tunnels ----------
@@ -107,10 +107,10 @@ cask "arc"
 cask "obsidian"
 
 # ---------- Editors / IDEs / terminals ----------
-cask "visual-studio-code"
+# cask "visual-studio-code"
 cask "iterm2"
 cask "sublime-text"
-cask "jetbrains-toolbox"
+# cask "jetbrains-toolbox"
 
 # ---------- AI tools ----------
 cask "claude"
@@ -122,7 +122,7 @@ cask "ollama"
 cask "slack"
 cask "telegram"
 cask "spark"
-cask "zalo"
+# cask "zalo"
 # If `cask "zalo"` errors out (cask was renamed/removed), install from https://zalo.me
 
 # ---------- Password managers / security ----------
@@ -144,7 +144,7 @@ cask "chromedriver"
 cask "raycast"
 cask "karabiner-elements"
 cask "stats"
-cask "stretchly"
+# cask "stretchly"
 cask "hidden-bar"
 cask "shottr"
 
